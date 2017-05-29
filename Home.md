@@ -1,2 +1,2 @@
-![](https://github.com/ChoiJiYoung/VRGraduationProject/VRBLOCK.PNG)
+![](https://github.com/ChoiJiYoung/VRGraduationProject/blob/master/VRBLOCK.PNG)
 # Welcome to the VRGraduationProject wiki!
